@@ -1,8 +1,6 @@
 Welcome to the github-example wiki!
 
-User documentation
-
-
+[User documentation](https://github.com/TomekTTT/github-example/wiki/User-documentation)
 
 Developer documentation
 
